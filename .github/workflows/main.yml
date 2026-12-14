@@ -18,7 +18,7 @@ jobs:
       - name: Extract Project
         run: |
           unzip -q KucingEngine-Android-Source.zip -d source
-          find source -type f -name "settings.gradle*" 
+          find source -type f -name "settings.gradle*"
 
       - name: Setup Java
         uses: actions/setup-java@v4
